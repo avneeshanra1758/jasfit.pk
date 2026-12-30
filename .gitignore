@@ -1,0 +1,12 @@
+.env
+config/credentials.php
+*.log
+uploads/*
+!uploads/.htaccess
+!uploads/products/
+!uploads/products/.gitkeep
+admin/uploads/*
+.DS_Store
+Thumbs.db
+database/_*.php
+database/migrate_*.php

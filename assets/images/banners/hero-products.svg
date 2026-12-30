@@ -1,0 +1,11 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'>
+  <defs><linearGradient id='h' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#080808'/><stop offset='100%' stop-color='#191919'/></linearGradient></defs>
+  <rect width='1600' height='900' fill='url(#h)'/>
+  <circle cx='1280' cy='180' r='260' fill='#FF4B0B' opacity='.15'/>
+  <circle cx='300' cy='700' r='220' fill='#FF4B0B' opacity='.08'/>
+  <rect x='980' y='220' width='220' height='360' rx='30' fill='#111' stroke='#FF4B0B' stroke-width='4'/>
+  <rect x='1180' y='280' width='200' height='320' rx='28' fill='#151515' stroke='#333' stroke-width='3'/>
+  <rect x='820' y='300' width='180' height='300' rx='26' fill='#0d0d0d' stroke='#FF6A2B' stroke-width='3'/>
+  <text x='120' y='420' fill='#fff' font-family='Arial Black, Arial' font-size='72'>JASFIT</text>
+  <text x='120' y='500' fill='#FF4B0B' font-family='Arial' font-size='36'>PREMIUM SUPPLEMENTS</text>
+</svg>

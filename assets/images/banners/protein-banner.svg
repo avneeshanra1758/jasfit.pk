@@ -1,0 +1,6 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='500' viewBox='0 0 1400 500'>
+  <rect width='1400' height='500' fill='#0d0d0d'/>
+  <circle cx='1100' cy='250' r='180' fill='#FF4B0B' opacity='.2'/>
+  <text x='80' y='260' fill='#fff' font-family='Arial Black, Arial' font-size='64'>PROTEIN ESSENTIALS</text>
+  <text x='80' y='330' fill='#bbb' font-family='Arial' font-size='28'>Whey · Isolate · Casein</text>
+</svg>

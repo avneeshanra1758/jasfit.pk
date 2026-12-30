@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" fill="none" role="img" aria-label="JASFIT">
+  <defs>
+    <linearGradient id="o" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF6A2B"/>
+      <stop offset="1" stop-color="#FF4B0B"/>
+    </linearGradient>
+  </defs>
+  <!-- mark -->
+  <circle cx="52" cy="55" r="40" fill="#151515" stroke="url(#o)" stroke-width="4"/>
+  <path d="M38 70c2-18 12-30 26-34 8-2 16 0 22 6" stroke="url(#o)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M52 36c0 0 2 14 2 22l-10 20M54 48l14 8 8 18M44 78l-8 12M66 74l10 14" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="52" cy="30" r="7" fill="#fff"/>
+  <path d="M70 52h16" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="72" cy="52" r="4" fill="#fff"/><circle cx="86" cy="52" r="4" fill="#fff"/>
+  <!-- wordmark -->
+  <text x="108" y="72" font-family="Arial Black, Impact, Haettenschweiler, sans-serif" font-size="54" font-style="italic" font-weight="900" letter-spacing="-1.5">
+    <tspan fill="#FFFFFF">JAS</tspan><tspan fill="url(#o)">FIT</tspan>
+  </text>
+</svg>

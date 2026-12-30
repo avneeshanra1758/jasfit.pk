@@ -1,0 +1,25 @@
+Options -Indexes
+DirectoryIndex index.php index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Live domain: force HTTPS + non-www
+  RewriteCond %{HTTP_HOST} ^(www\.)?jasfit\.pk$ [NC]
+  RewriteCond %{HTTPS} !=on
+  RewriteRule ^ https://jasfit.pk%{REQUEST_URI} [L,R=301]
+
+  RewriteCond %{HTTP_HOST} ^www\.jasfit\.pk$ [NC]
+  RewriteRule ^ https://jasfit.pk%{REQUEST_URI} [L,R=301]
+
+  # Block secrets
+  RewriteRule ^(\.env|\.env\..*)$ - [F,L]
+  RewriteRule ^database/.*$ - [F,L]
+  RewriteRule ^config/credentials\.php$ - [F,L]
+
+  # Pretty URLs (works at domain root and local /jasfit/)
+  RewriteRule ^category/([a-z0-9\-]+)/?$ category.php?slug=$1 [L,QSA]
+  RewriteRule ^product/([a-z0-9\-]+)/?$ product.php?slug=$1 [L,QSA]
+  RewriteRule ^shop/?$ shop.php [L,QSA]
+  RewriteRule ^page/([a-z0-9\-]+)/?$ page.php?slug=$1 [L,QSA]
+</IfModule>
