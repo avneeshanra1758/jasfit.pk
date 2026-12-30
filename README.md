@@ -119,3 +119,7 @@ Query-string URLs (`shop.php`, `product.php?slug=...`) also work.
 - Keep `.env` private
 - Use HTTPS in production
 - Configure real mail delivery for password resets (local setup shows reset link on screen)
+
+
+
+Live: https://jasfit.pk/
